@@ -53,23 +53,25 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				glass: 'hsl(var(--glass))'
-			},
-			backgroundImage: {
-				'gradient-primary': 'var(--gradient-primary)',
-				'gradient-secondary': 'var(--gradient-secondary)',
-				'gradient-accent': 'var(--gradient-accent)',
-				'gradient-bg': 'var(--gradient-bg)',
-				'gradient-glass': 'var(--gradient-glass)'
-			},
-			boxShadow: {
-				'glow': 'var(--shadow-glow)',
-				'card': 'var(--shadow-card)',
-				'input': 'var(--shadow-input)'
-			},
-			fontFamily: {
-				'mono': ['JetBrains Mono', 'monospace'],
-				'sans': ['Inter', 'sans-serif']
+				casino: {
+					green: 'hsl(var(--casino-green))',
+					gold: 'hsl(var(--casino-gold))',
+					purple: 'hsl(var(--casino-purple))',
+					red: 'hsl(var(--casino-red))',
+					dark: 'hsl(var(--casino-dark))',
+					surface: 'hsl(var(--casino-surface))',
+					elevated: 'hsl(var(--casino-elevated))'
+				},
+				sidebar: {
+					DEFAULT: 'hsl(var(--sidebar-background))',
+					foreground: 'hsl(var(--sidebar-foreground))',
+					primary: 'hsl(var(--sidebar-primary))',
+					'primary-foreground': 'hsl(var(--sidebar-primary-foreground))',
+					accent: 'hsl(var(--sidebar-accent))',
+					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
+					border: 'hsl(var(--sidebar-border))',
+					ring: 'hsl(var(--sidebar-ring))'
+				}
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
